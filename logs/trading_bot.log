@@ -1,0 +1,133 @@
+2025-04-21 10:15:02 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-04-21 10:15:02 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-21 10:15:02 | INFO     | trading_bot.cli | Connected to Binance Testnet (server time: 1745226902341)
+2025-04-21 10:15:02 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2025-04-21 10:15:02 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":3274892,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Testnet-abc123","price":"0","avgPrice":"93412.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"93.41250","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1745226902431}
+2025-04-21 10:15:02 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2025-04-21 10:15:02 | INFO     | trading_bot.orders | Order accepted | orderId=3274892 status=FILLED executedQty=0.001
+2025-04-21 10:15:02 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2025-04-21 10:22:15 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-04-21 10:22:15 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-21 10:22:15 | INFO     | trading_bot.cli | Connected to Binance Testnet (server time: 1745227335112)
+2025-04-21 10:22:15 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3500', 'timeInForce': 'GTC'}
+2025-04-21 10:22:15 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":3274901,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-Testnet-def456","price":"3500","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1745227335201}
+2025-04-21 10:22:15 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3500 stop=None
+2025-04-21 10:22:15 | INFO     | trading_bot.orders | Order accepted | orderId=3274901 status=NEW executedQty=0
+2025-04-21 10:22:15 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2025-04-21 10:30:44 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-04-21 10:30:44 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-21 10:30:44 | INFO     | trading_bot.cli | Connected to Binance Testnet (server time: 1745227844205)
+2025-04-21 10:30:44 | WARNING  | trading_bot.orders | Validation failed: Price is required for LIMIT orders.
+2025-04-21 10:30:44 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2025-04-21 10:35:11 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-04-21 10:35:11 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-21 10:35:11 | INFO     | trading_bot.cli | Connected to Binance Testnet (server time: 1745228111874)
+2025-04-21 10:35:11 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '95000'}
+2025-04-21 10:35:11 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":3274912,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Testnet-ghi789","price":"0","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"BUY","stopPrice":"95000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1745228111960}
+2025-04-21 10:35:11 | INFO     | trading_bot.orders | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=95000
+2025-04-21 10:35:11 | INFO     | trading_bot.orders | Order accepted | orderId=3274912 status=NEW executedQty=0
+2025-04-21 10:35:11 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 05:52:51 | INFO     | trading_bot.test | Logging system initialised OK
+2026-04-21 12:45:38 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:45:38 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:45:50 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:45:50 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:46:03 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:46:03 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:46:03 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:46:03 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:46:04 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776755764995}
+2026-04-21 12:46:04 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776755764995)
+2026-04-21 12:46:04 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 12:46:04 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 12:46:04 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:46:04 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:46:04 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 12:46:29 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:46:29 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.001', 'price': '95000', 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:46:29 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:46:29 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:46:30 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776755790947}
+2026-04-21 12:46:30 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776755790947)
+2026-04-21 12:46:30 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=95000 stop=None
+2026-04-21 12:46:30 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '95000', 'timeInForce': 'GTC'}
+2026-04-21 12:46:30 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:46:30 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:46:30 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 12:49:37 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:49:37 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:49:37 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:49:37 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:49:39 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776755979551}
+2026-04-21 12:49:39 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776755979551)
+2026-04-21 12:49:39 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 12:49:39 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 12:49:39 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:49:39 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:49:39 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 12:50:42 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:50:42 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:50:42 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:50:42 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:50:43 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756044407}
+2026-04-21 12:50:43 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756044407)
+2026-04-21 12:50:43 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 12:50:43 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 12:50:44 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:50:44 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:50:44 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 12:51:12 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:51:12 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:51:12 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:51:12 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:51:13 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756074003}
+2026-04-21 12:51:13 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756074003)
+2026-04-21 12:51:13 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 12:51:13 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 12:51:13 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:51:13 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:51:13 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 12:55:19 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 12:55:19 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 12:55:19 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 12:55:19 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 12:55:20 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756320599}
+2026-04-21 12:55:20 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756320599)
+2026-04-21 12:55:20 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 12:55:20 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 12:55:20 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=400  body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-21 12:55:20 | ERROR    | trading_bot.orders | API error placing order: code=-1022 msg=Signature for this request is not valid.
+2026-04-21 12:55:20 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 13:04:07 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 13:04:07 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 13:04:07 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 13:04:07 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 13:04:08 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756849002}
+2026-04-21 13:04:08 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756849002)
+2026-04-21 13:04:08 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-21 13:04:08 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-21 13:04:08 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=200  body={"symbol":"BTCUSDT","orderId":7480129,"orderListId":-1,"clientOrderId":"y9lOLoIokRIWNqUpis8gm3","transactTime":1776756849203,"price":"0.00000000","origQty":"0.00100000","executedQty":"0.00100000","origQuoteOrderQty":"0.00000000","cummulativeQuoteQty":"76.03338000","status":"FILLED","timeInForce":"GTC","type":"MARKET","side":"BUY","workingTime":1776756849203,"fills":[{"price":"76033.38000000","qty":"0.00100000","commission":"0.00000000","commissionAsset":"BTC","tradeId":1935821}],"selfTradePreven
+2026-04-21 13:04:08 | INFO     | trading_bot.orders | Order accepted | orderId=7480129 status=FILLED executedQty=0.00100000
+2026-04-21 13:04:08 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 13:04:24 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 13:04:24 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.001', 'price': '95000', 'stop_price': None, 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 13:04:24 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 13:04:24 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 13:04:24 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756865190}
+2026-04-21 13:04:24 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756865190)
+2026-04-21 13:04:24 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=95000 stop=None
+2026-04-21 13:04:24 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '95000', 'timeInForce': 'GTC'}
+2026-04-21 13:04:24 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=200  body={"symbol":"BTCUSDT","orderId":7480199,"orderListId":-1,"clientOrderId":"Q7iyepSasArEFfDM3iuv61","transactTime":1776756865360,"price":"95000.00000000","origQty":"0.00100000","executedQty":"0.00000000","origQuoteOrderQty":"0.00000000","cummulativeQuoteQty":"0.00000000","status":"NEW","timeInForce":"GTC","type":"LIMIT","side":"SELL","workingTime":1776756865360,"fills":[],"selfTradePreventionMode":"EXPIRE_MAKER"}
+2026-04-21 13:04:24 | INFO     | trading_bot.orders | Order accepted | orderId=7480199 status=NEW executedQty=0.00000000
+2026-04-21 13:04:24 | INFO     | trading_bot.cli | === Trading Bot finished ===
+2026-04-21 13:05:07 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-04-21 13:05:07 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'STOP_LOSS_LIMIT', 'quantity': '0.001', 'price': '95000', 'stop_price': '94500', 'api_key': None, 'api_secret': None, 'verbose': False}
+2026-04-21 13:05:07 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binance.vision)
+2026-04-21 13:05:07 | DEBUG    | trading_bot.client | → GET /api/v3/time  params={}
+2026-04-21 13:05:08 | DEBUG    | trading_bot.client | ← GET /api/v3/time  status=200  body={"serverTime":1776756909438}
+2026-04-21 13:05:08 | INFO     | trading_bot.cli | Connected to Binance Spot Testnet (server time: 1776756909438)
+2026-04-21 13:05:08 | INFO     | trading_bot.orders | Placing BUY STOP_LOSS_LIMIT order | symbol=BTCUSDT qty=0.001 price=95000 stop=94500
+2026-04-21 13:05:08 | DEBUG    | trading_bot.client | → POST /api/v3/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LOSS_LIMIT', 'quantity': '0.001', 'price': '95000', 'stopPrice': '94500', 'timeInForce': 'GTC'}
+2026-04-21 13:05:09 | DEBUG    | trading_bot.client | ← POST /api/v3/order  status=200  body={"symbol":"BTCUSDT","orderId":7480445,"orderListId":-1,"clientOrderId":"d0Dv2MXurF4UFlym32nkvD","transactTime":1776756909631}
+2026-04-21 13:05:09 | INFO     | trading_bot.orders | Order accepted | orderId=7480445 status=None executedQty=None
+2026-04-21 13:05:09 | INFO     | trading_bot.cli | === Trading Bot finished ===
